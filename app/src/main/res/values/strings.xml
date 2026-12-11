@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Amphibians</string>
+    <string name="try_again">Try again</string>
+    <string name="amphibian_load_error">Unable to load amphibians. Check your connection and try again.</string>
+    <string name="empty_list">No amphibians found.</string>
+    <string name="photo_error">Photo unavailable</string>
+</resources>

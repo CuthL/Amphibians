@@ -1,0 +1,8 @@
+R_DEF: Internal format may change without notice
+local
+string amphibian_load_error
+string app_name
+string empty_list
+string photo_error
+string try_again
+style Theme.Amphibians

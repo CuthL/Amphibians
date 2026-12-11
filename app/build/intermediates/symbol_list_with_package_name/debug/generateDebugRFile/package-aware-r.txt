@@ -1,0 +1,7 @@
+com.example.amphibians
+string amphibian_load_error
+string app_name
+string empty_list
+string photo_error
+string try_again
+style Theme_Amphibians
